@@ -10,6 +10,17 @@ file matters as much as that does.
 
 ## [Unreleased]
 
+## [0.8.3] - 2026-12-07
+
+### Changed
+
+- **Zecret now requires `cryptography` 51.0.1 or later.** A maintenance
+  release and nothing else: no screen changed, no key moved, and a diary
+  written by 0.8.2 opens with the same password and no migration. The
+  library that does the AES-256-GCM is on its current release, and
+  upgrading Zecret upgrades it rather than leaving an install behind on
+  the 50 series.
+
 ## [0.8.2] - 2026-10-16
 
 ### Added
@@ -599,7 +610,8 @@ written today will be readable by every later Zecret or migrated by one.
   them: the file reveals *which days* have entries, though not a word of
   what they say.
 
-[Unreleased]: https://github.com/kfurtak1024/zecret/compare/v0.8.2...HEAD
+[Unreleased]: https://github.com/kfurtak1024/zecret/compare/v0.8.3...HEAD
+[0.8.3]: https://github.com/kfurtak1024/zecret/compare/v0.8.2...v0.8.3
 [0.8.2]: https://github.com/kfurtak1024/zecret/compare/v0.8.1...v0.8.2
 [0.8.1]: https://github.com/kfurtak1024/zecret/compare/v0.8.0...v0.8.1
 [0.8.0]: https://github.com/kfurtak1024/zecret/compare/v0.7.1...v0.8.0
