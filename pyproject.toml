@@ -25,7 +25,7 @@ classifiers = [
 ]
 dependencies = [
     "textual>=8.2",
-    "cryptography>=50.0.2",
+    "cryptography>=51.0.1",
     "argon2-cffi>=25.1",
     "zxcvbn>=4.5",
 ]
