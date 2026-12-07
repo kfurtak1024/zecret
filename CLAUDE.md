@@ -188,7 +188,7 @@ Do not weaken any of these for convenience:
    without a MAC. Wrong-password / tampered-data detection depends on this:
    decryption must fail loudly (`ZecretDecryptError`) rather than silently
    returning garbage. The cipher is **AES-256-GCM**: `cryptography` still
-   does not expose XChaCha20-Poly1305 (checked against 50.0.0), so the
+   does not expose XChaCha20-Poly1305 (checked against 51.0.1), so the
    documented fallback is what ships. It is fixed rather than negotiated —
    the file format records no cipher id, so changing it needs a format
    version bump and a migration.
